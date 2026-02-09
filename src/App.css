@@ -1,0 +1,126 @@
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  margin: 0;
+}
+
+.app {
+  min-height: 100vh;
+  background: linear-gradient(#fff1f5, #fce7f3);
+  padding: 20px;
+  transition: 0.4s ease;
+}
+
+.app.dark {
+  background: linear-gradient(#4a2c3a, #6b3f55);
+  color: white;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header button {
+  border: none;
+  background: #f8b4c0;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.todo-input {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.todo-input input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 25px;
+  border: none;
+}
+
+.todo-input button {
+  background: #f472b6;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 25px;
+  color: white;
+  cursor: pointer;
+}
+
+.todo-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.todo-item {
+  background: white;
+  padding: 14px 18px;
+  border-radius: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.app.dark .todo-item {
+  background: #7a4a61;
+}
+
+.todo-item.completed span {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.todo-item span {
+  cursor: pointer;
+}
+
+.todo-item button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.progress-text {
+  text-align: center;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.appreciation {
+  text-align: center;
+  color: #d946ef;
+  animation: fadeUp 0.5s ease;
+}
+
+.hearts {
+  text-align: center;
+  font-size: 24px;
+  animation: float 2s ease;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0% { opacity: 0; }
+  50% { opacity: 1; }
+  100% { opacity: 0; }
+}
